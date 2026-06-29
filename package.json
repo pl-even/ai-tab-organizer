@@ -1,0 +1,17 @@
+{
+  "name": "ai-tab-organizer",
+  "version": "1.0.0",
+  "description": "Organizes all your open browser tabs into AI-generated groups using your own OpenAI API key.",
+  "type": "module",
+  "scripts": {
+    "build": "tsc && vite build",
+    "watch": "vite build --watch",
+    "dev": "vite build --watch"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.0.270",
+    "typescript": "^5.5.4",
+    "vite": "^8.1.0"
+  },
+  "license": "MIT"
+}
